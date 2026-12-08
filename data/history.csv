@@ -70,3 +70,5 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-06,Luka Doncic,PTS,over,29.5,-178.0,,,1.28,-1.28,-1.0,L,27,2026-12-07T00:14:19Z,True
 2026-12-06,Matisse Thybulle,PTS,over,5.5,-102.0,,,1.0,-1.0,-1.0,L,3,2026-12-07T00:14:19Z,True
 2026-12-06,Kyshawn George,PTS,over,14.5,142.0,,,0.68,0.966,1.42,W,19,2026-12-07T00:16:34Z,True
+2026-12-07,Brandin Podziemski,PTS,over,19.5,250.0,,,0.5,-0.5,-1.0,L,12,2026-12-07T23:04:34Z,False
+2026-12-07,Julius Randle,REB,over,7.5,235.0,,,0.49,1.151,2.35,W,8,2026-12-07T23:50:59Z,False
