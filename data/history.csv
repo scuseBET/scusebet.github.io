@@ -77,3 +77,10 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-11,Payton Pritchard,AST,over,4.5,154.0,,,0.5,-0.5,-1.0,L,2,2026-12-12T01:00:48Z,False
 2026-12-12,Karl-Anthony Towns,P+A,under,24.5,-102.0,108,-5.0,1.5,1.47,0.98,W,16,2026-12-12T17:40:58Z,False
 2026-12-12,Anthony Davis,REB,over,11.5,190.0,,,0.5,-0.5,-1.0,L,11,2026-12-12T22:42:51Z,False
+2026-12-13,Jeremiah Fears,R+A,over,9.5,118.0,,,0.5,-0.5,-1.0,L,9,2026-12-13T06:10:59Z,False
+2026-12-13,Domantas Sabonis,R+A,over,16.5,-106.0,-112,2.49,0.14,-0.14,-1.0,L,8,2026-12-13T07:00:58Z,False
+2026-12-13,Darius Acuff Jr.,AST,under,7.5,-102.0,-107,2.54,0.19,0.186,0.98,W,5,2026-12-13T07:00:58Z,False
+2026-12-13,Aaron Nesmith,AST,under,2.5,-188.0,,,0.08,-0.08,-1.0,L,3,2026-12-13T11:54:35Z,False
+2026-12-13,Aaron Nesmith,REB,over,5.5,280.0,,,0.5,1.4,2.8,W,6,2026-12-13T11:54:35Z,False
+2026-12-13,Max Strus,3PM,under,1.5,102.0,102,-0.09,0.26,0.265,1.02,W,1,2026-12-13T20:30:12Z,False
+2026-12-13,Julian Champagnie,REB,under,5.5,104.0,-113,8.45,0.27,0.281,1.04,W,4,2026-12-13T20:30:12Z,False
