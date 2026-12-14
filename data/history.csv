@@ -30,7 +30,6 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-01,Klay Thompson,REB,over,2.5,174.0,,,0.5,0.87,1.74,W,3,2026-12-02T00:38:46Z,False
 2026-12-01,Isaac Okoro,REB,over,3.5,240.0,,,0.5,1.2,2.4,W,5,2026-12-02T00:38:46Z,False
 2026-12-01,Nickeil Alexander-Walker,REB,over,3.5,164.0,,,0.5,-0.5,-1.0,L,2,2026-12-02T00:38:46Z,False
-2026-12-01,Nic Claxton,PTS,over,9.5,230.0,,,0.5,-0.5,-1.0,L,4,2026-12-02T00:38:46Z,False
 2026-12-01,Cam Spencer,AST,over,3.5,-350.0,,,1.5,0.429,0.286,W,7,2026-12-02T00:39:39Z,True
 2026-12-01,Devin Booker,PTS,over,19.5,106.0,,,0.71,-0.71,-1.0,L,13,2026-12-02T03:00:31Z,True
 2026-12-01,Devin Booker,R+A,under,10.5,-102.0,,,0.24,0.235,0.98,W,8,2026-12-02T03:10:40Z,True
@@ -45,7 +44,6 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-02,Nikola Jokic,AST,over,10.5,200.0,,,0.3,0.6,2.0,W,11,2026-12-02T23:38:29Z,False
 2026-12-02,Nikola Jokic,PTS,over,19.5,-290.0,,,1.0,-1.0,-1.0,L,18,2026-12-03T00:21:08Z,True
 2026-12-02,Jamal Murray,PTS,over,19.5,-112.0,,,1.34,1.197,0.893,W,39,2026-12-03T00:30:40Z,True
-2026-12-02,Shai Gilgeous-Alexander,REB,over,4.5,152.0,,,0.5,0.76,1.52,W,7,2026-12-03T00:49:38Z,False
 2026-12-02,Payton Pritchard,3PM,under,2.5,-166.0,,,0.33,0.199,0.602,W,2,2026-12-03T01:13:22Z,True
 2026-12-03,Bilal Coulibaly,PTS,over,9.5,255.0,,,0.5,-0.5,-1.0,L,0,2026-12-03T23:26:13Z,False
 2026-12-03,Toumani Camara,R+A,over,9.5,460.0,,,0.3,-0.3,-1.0,L,9,2026-12-03T23:59:38Z,False
@@ -53,7 +51,6 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-03,Jalen Smith,AST,over,2.5,158.0,,,0.84,1.327,1.58,W,4,2026-12-04T00:19:48Z,False
 2026-12-03,Ja Morant,AST,over,7.5,240.0,,,0.25,-0.25,-1.0,L,4,2026-12-04T01:54:02Z,False
 2026-12-03,Bam Adebayo,PTS,under,24.5,-122.0,,,1.28,1.05,0.82,W,23,2026-12-04T02:03:07Z,True
-2026-12-03,Brice Sensabaugh,PTS,over,19.5,280.0,,,0.37,-0.37,-1.0,L,12,2026-12-04T02:06:36Z,False
 2026-12-04,Joel Embiid,REB,over,11.5,225.0,,,0.5,-0.5,-1.0,L,7,2026-12-04T13:37:22Z,False
 2026-12-04,Dyson Daniels,R+A,under,14.5,-118.0,,,0.23,0.195,0.847,W,13,2026-12-04T23:36:34Z,False
 2026-12-04,P.J. Washington,PTS,over,9.5,126.0,,,0.45,0.567,1.26,W,18,2026-12-05T03:45:39Z,True
@@ -74,9 +71,7 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-07,Julius Randle,REB,over,7.5,235.0,,,0.49,1.151,2.35,W,8,2026-12-07T23:50:59Z,False
 2026-12-08,Zach Edey,REB,under,6.5,116.0,,,0.49,-0.49,-1.0,L,11,2026-12-08T05:19:43Z,False
 2026-12-08,Neemias Queta,R+A,over,9.5,126.0,,,0.5,-0.5,-1.0,L,9,2026-12-08T22:49:41Z,False
-2026-12-11,Payton Pritchard,AST,over,4.5,154.0,,,0.5,-0.5,-1.0,L,2,2026-12-12T01:00:48Z,False
 2026-12-12,Karl-Anthony Towns,P+A,under,24.5,-102.0,108,-5.0,1.5,1.47,0.98,W,16,2026-12-12T17:40:58Z,False
-2026-12-12,Anthony Davis,REB,over,11.5,190.0,,,0.5,-0.5,-1.0,L,11,2026-12-12T22:42:51Z,False
 2026-12-13,Jeremiah Fears,R+A,over,9.5,118.0,,,0.5,-0.5,-1.0,L,9,2026-12-13T06:10:59Z,False
 2026-12-13,Domantas Sabonis,R+A,over,16.5,-106.0,-112,2.49,0.14,-0.14,-1.0,L,8,2026-12-13T07:00:58Z,False
 2026-12-13,Darius Acuff Jr.,AST,under,7.5,-102.0,-107,2.54,0.19,0.186,0.98,W,5,2026-12-13T07:00:58Z,False
