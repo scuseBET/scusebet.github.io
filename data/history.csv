@@ -79,3 +79,17 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-13,Aaron Nesmith,REB,over,5.5,280.0,,,0.5,1.4,2.8,W,6,2026-12-13T11:54:35Z,False
 2026-12-13,Max Strus,3PM,under,1.5,102.0,102,-0.09,0.26,0.265,1.02,W,1,2026-12-13T20:30:12Z,False
 2026-12-13,Julian Champagnie,REB,under,5.5,104.0,-113,8.45,0.27,0.281,1.04,W,4,2026-12-13T20:30:12Z,False
+2026-12-14,Egor Demin,PTS,under,9.5,102.0,,,1.13,-1.13,-1.0,L,19,2026-12-14T23:14:13Z,False
+2026-12-14,Lauri Markkanen,PTS,under,17.5,-104.0,,,0.97,-0.97,-1.0,L,19,2026-12-14T23:14:13Z,False
+2026-12-14,Naji Marshall,PRA,under,19.5,-118.0,,,1.33,1.127,0.847,W,8,2026-12-14T23:14:13Z,False
+2026-12-14,Aaron Wiggins,AST,over,2.5,112.0,108,1.7,0.86,-0.86,-1.0,L,2,2026-12-14T23:14:13Z,False
+2026-12-14,Brice Sensabaugh,R+A,under,4.5,118.0,,,1.0,-1.0,-1.0,L,6,2026-12-14T23:14:13Z,False
+2026-12-14,Kentavious Caldwell-Pope,3PM,over,1.5,146.0,,,0.78,-0.78,-1.0,L,0,2026-12-14T23:14:13Z,False
+2026-12-14,Trae Young,R+A,under,10.5,102.0,-108,4.84,0.13,0.133,1.02,W,9,2026-12-14T23:14:13Z,False
+2026-12-14,Trae Young,REB,under,2.5,-125.0,,,1.04,-1.04,-1.0,L,3,2026-12-14T23:42:27Z,False
+2026-12-14,Alex Sarr,AST,over,1.5,140.0,,,0.91,1.274,1.4,W,2,2026-12-14T23:42:27Z,False
+2026-12-14,Aaron Wiggins,REB,over,5.5,280.0,,,0.5,-0.5,-1.0,L,1,2026-12-15T00:01:06Z,False
+2026-12-14,Trae Young,REB,over,3.5,285.0,,,0.33,-0.33,-1.0,L,3,2026-12-15T00:01:06Z,False
+2026-12-14,Quentin Grimes,3PM,over,2.5,162.0,148,5.61,0.43,0.697,1.62,W,5,2026-12-15T00:10:41Z,False
+2026-12-14,Isaac Okoro,REB,over,3.5,215.0,,,0.5,1.075,2.15,W,4,2026-12-15T00:54:08Z,False
+2026-12-14,Brayden Burries,AST,over,3.5,158.0,,,0.5,0.79,1.58,W,4,2026-12-15T00:54:08Z,False
