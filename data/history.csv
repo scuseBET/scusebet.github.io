@@ -12,6 +12,7 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-11-29,Klay Thompson,3PM,over,2.5,-102.0,,,1.07,1.049,0.98,W,3,2026-11-29T22:16:33Z,True
 2026-11-29,Oso Ighodaro,REB,under,7.5,-110.0,,,1.14,1.036,0.909,W,6,2026-11-29T22:33:28Z,True
 2026-11-29,Giannis Antetokounmpo,REB,over,9.5,112.0,,,1.5,-1.5,-1.0,L,9,2026-11-29T22:35:11Z,True
+2026-11-29,Luka Doncic,AST,over,5.5,-350.0,,,1.24,0.355,0.286,W,6,2026-11-29T22:35:11Z,True
 2026-11-30,De'Aaron Fox,AST,over,5.5,-106.0,-123,7.28,1.5,-1.5,-1.0,L,5,2026-11-30T19:07:56Z,False
 2026-11-30,Ausar Thompson,AST,under,5.5,120.0,,,0.19,-0.19,-1.0,L,6,2026-11-30T23:33:08Z,False
 2026-11-30,Alperen Sengun,REB,over,8.5,102.0,,,0.61,-0.61,-1.0,L,3,2026-11-30T23:57:12Z,False
@@ -99,3 +100,10 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-15,Harrison Barnes,PTS,over,9.5,290.0,,,0.3,-0.3,-1.0,L,4,2026-12-16T00:29:38Z,False
 2026-12-15,Jarrett Allen,REB,over,8.5,152.0,,,0.5,0.76,1.52,W,12,2026-12-16T00:51:29Z,False
 2026-12-15,Scoot Henderson,AST,over,4.5,360.0,,,0.3,-0.3,-1.0,L,2,2026-12-16T02:19:40Z,False
+2026-12-16,Morez Johnson Jr.,REB,under,4.5,-108.0,,,0.9,-0.9,-1.0,L,9,2026-12-17T00:03:56Z,False
+2026-12-16,Ryan Rollins,AST,under,4.5,112.0,115,-1.36,0.91,1.019,1.12,W,4,2026-12-17T00:03:56Z,False
+2026-12-16,Jordan Walsh,3PM,under,0.5,180.0,,,0.87,-0.87,-1.0,L,2,2026-12-17T00:03:56Z,False
+2026-12-16,Draymond Green,3PM,under,0.5,128.0,,,1.19,1.523,1.28,W,0,2026-12-17T00:03:56Z,False
+2026-12-16,Yaxel Lendeborg,PTS,over,24.5,240.0,,,0.5,-0.5,-1.0,L,15,2026-12-17T00:08:18Z,False
+2026-12-16,Amen Thompson,AST,over,3.5,168.0,136,13.47,0.5,0.84,1.68,W,5,2026-12-17T00:40:26Z,False
+2026-12-16,Jonathan Kuminga,AST,over,2.5,168.0,131,16.23,0.5,-0.5,-1.0,L,2,2026-12-17T01:33:24Z,False
