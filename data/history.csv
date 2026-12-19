@@ -114,3 +114,15 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-17,VJ Edgecombe,AST,over,5.5,285.0,,,0.5,-0.5,-1.0,L,4,2026-12-17T23:18:09Z,False
 2026-12-17,LeBron James,PTS,over,19.5,230.0,,,0.5,1.15,2.3,W,21,2026-12-18T00:07:49Z,False
 2026-12-17,Trevon Brazile,P+R,over,13.5,-136.0,,,0.5,0.367,0.735,W,20,2026-12-18T01:46:42Z,False
+2026-12-18,Shai Gilgeous-Alexander,3PM,under,1.5,136.0,139,-1.09,1.04,-1.04,-1.0,L,2,2026-12-18T05:10:29Z,False
+2026-12-18,Kevin Porter Jr.,3PM,under,0.5,146.0,119,12.13,0.69,1.007,1.46,W,0,2026-12-18T05:29:12Z,False
+2026-12-18,Jaden McDaniels,REB,over,7.5,285.0,,,0.5,1.425,2.85,W,8,2026-12-18T16:12:58Z,False
+2026-12-18,Austin Reaves,PTS,over,29.5,240.0,,,0.5,1.2,2.4,W,35,2026-12-18T16:46:31Z,False
+2026-12-18,Jusuf Nurkic,P+A,under,11.5,102.0,,,1.25,-1.25,-1.0,L,17,2026-12-18T23:24:08Z,False
+2026-12-18,Jonathan Kuminga,AST,over,2.5,158.0,,,0.65,-0.65,-1.0,L,1,2026-12-18T23:24:08Z,False
+2026-12-18,Ryan Rollins,AST,over,4.5,-115.0,,,1.5,1.305,0.87,W,7,2026-12-18T23:24:08Z,False
+2026-12-18,Kel'el Ware,3PM,over,1.5,158.0,152,2.22,0.42,-0.42,-1.0,L,1,2026-12-18T23:24:08Z,False
+2026-12-18,Derrick White,R+A,over,8.5,102.0,,,0.92,0.938,1.02,W,11,2026-12-18T23:24:08Z,False
+2026-12-18,Jaxson Hayes,REB,under,4.5,108.0,,,0.78,-0.78,-1.0,L,5,2026-12-18T23:24:08Z,False
+2026-12-18,Daniss Jenkins,AST,over,5.5,146.0,,,0.5,-0.5,-1.0,L,5,2026-12-18T23:35:42Z,False
+2026-12-18,Rudy Gobert,PRA,over,24.5,255.0,,,0.5,-0.5,-1.0,L,24,2026-12-19T00:13:33Z,False
