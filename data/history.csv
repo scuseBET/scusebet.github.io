@@ -126,3 +126,12 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-18,Jaxson Hayes,REB,under,4.5,108.0,,,0.78,-0.78,-1.0,L,5,2026-12-18T23:24:08Z,False
 2026-12-18,Daniss Jenkins,AST,over,5.5,146.0,,,0.5,-0.5,-1.0,L,5,2026-12-18T23:35:42Z,False
 2026-12-18,Rudy Gobert,PRA,over,24.5,255.0,,,0.5,-0.5,-1.0,L,24,2026-12-19T00:13:33Z,False
+2026-12-19,Anthony Black,AST,under,4.5,118.0,-104,11.2,0.73,0.861,1.18,W,4,2026-12-19T05:46:11Z,False
+2026-12-19,Desmond Bane,3PM,under,3.5,-114.0,-109,-1.99,1.5,-1.5,-1.0,L,5,2026-12-19T05:46:22Z,False
+2026-12-19,Jake LaRavia,REB,under,4.5,118.0,120,-0.72,0.63,0.743,1.18,W,2,2026-12-19T16:00:04Z,False
+2026-12-19,Nic Claxton,PTS,under,7.5,-132.0,,,1.5,1.137,0.758,W,6,2026-12-19T17:07:05Z,False
+2026-12-19,Cameron Johnson,R+A,under,5.5,-114.0,-122,3.19,0.24,0.21,0.877,W,5,2026-12-19T20:50:06Z,False
+2026-12-19,Quentin Grimes,R+A,under,7.5,114.0,111,1.37,0.28,-0.28,-1.0,L,10,2026-12-19T20:50:06Z,False
+2026-12-19,Jalen Suggs,REB,over,5.5,186.0,,,0.5,0.93,1.86,W,9,2026-12-19T23:03:20Z,False
+2026-12-19,Kingston Flemings,AST,over,7.5,200.0,,,0.5,-0.5,-1.0,L,6,2026-12-19T23:54:00Z,False
+2026-12-19,Jake LaRavia,REB,over,5.5,188.0,,,0.5,-0.5,-1.0,L,2,2026-12-20T01:33:49Z,False
