@@ -161,3 +161,16 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-20,Isaiah Hartenstein,P+A,over,14.5,114.0,,,0.5,-0.5,-1.0,L,13,2026-12-20T22:55:26Z,False
 2026-12-20,Ousmane Dieng,P+A,over,12.5,120.0,,,0.49,0.588,1.2,W,16,2026-12-21T00:42:16Z,False
 2026-12-20,Andrew Nembhard,AST,over,8.5,134.0,,,0.5,0.67,1.34,W,10,2026-12-21T02:23:38Z,False
+2026-12-21,Brandon Miller,3PM,under,2.5,106.0,110,-1.88,0.7,0.742,1.06,W,2,2026-12-21T05:20:20Z,False
+2026-12-21,Brayden Burries,PTS,under,14.5,102.0,124,-9.79,1.29,-1.29,-1.0,L,18,2026-12-21T07:20:48Z,False
+2026-12-21,Coby White,AST,over,5.5,172.0,,,0.4,-0.4,-1.0,L,4,2026-12-21T07:38:03Z,False
+2026-12-21,Donovan Mitchell,AST,over,5.5,200.0,,,0.39,0.78,2.0,W,7,2026-12-21T13:06:13Z,False
+2026-12-21,Grayson Allen,AST,over,3.5,150.0,149,0.57,0.39,0.585,1.5,W,4,2026-12-21T15:59:34Z,False
+2026-12-21,Max Strus,AST,over,3.5,250.0,,,0.5,-0.5,-1.0,L,1,2026-12-21T16:34:01Z,False
+2026-12-21,LaMelo Ball,REB,over,5.5,200.0,,,0.5,-0.5,-1.0,L,4,2026-12-21T17:21:47Z,False
+2026-12-21,Jarrett Allen,PRA,under,21.5,-115.0,,,0.71,-0.71,-1.0,L,27,2026-12-21T23:19:30Z,False
+2026-12-21,Tyler Kolek,R+A,under,10.5,104.0,,,0.91,0.946,1.04,W,3,2026-12-21T23:19:30Z,False
+2026-12-21,Ryan Rollins,PRA,under,25.5,-104.0,-101,-1.51,0.83,-0.83,-1.0,L,29,2026-12-21T23:19:30Z,False
+2026-12-21,Julian Champagnie,3PM,over,3.5,146.0,140,2.71,0.38,-0.38,-1.0,L,2,2026-12-21T23:19:30Z,False
+2026-12-21,Quentin Grimes,REB,over,3.5,200.0,,,0.5,-0.5,-1.0,L,3,2026-12-21T23:31:55Z,False
+2026-12-21,Josh Giddey,PTS,over,14.5,220.0,,,0.5,-0.5,-1.0,L,14,2026-12-22T00:10:38Z,False
