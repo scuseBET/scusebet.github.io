@@ -228,6 +228,7 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-25,Jamal Murray,R+A,over,10.5,-108.0,-115,2.98,0.92,-0.92,-1.0,L,10,2026-12-25T15:45:04Z,False
 2026-12-25,OG Anunoby,REB,over,5.5,162.0,,,0.5,0.81,1.62,W,6,2026-12-25T16:22:35Z,False
 2026-12-25,Quentin Grimes,AST,over,4.5,152.0,,,0.5,0.76,1.52,W,5,2026-12-25T17:17:21Z,False
+2026-12-25,Jalen Brunson,PTS,over,24.5,132.0,,,0.85,1.122,1.32,W,32,2026-12-25T17:53:31Z,True
 2026-12-25,Collin Sexton,AST,over,3.5,176.0,,,0.5,0.88,1.76,W,5,2026-12-25T20:58:11Z,False
 2026-12-25,Derrick Jones Jr.,PTS,over,14.5,240.0,,,0.44,-0.44,-1.0,L,10,2026-12-25T21:52:11Z,False
 2026-12-25,Rudy Gobert,AST,over,2.5,194.0,,,0.5,0.97,1.94,W,5,2026-12-25T23:39:00Z,False
