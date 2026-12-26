@@ -217,3 +217,21 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-23,Daniel Gafford,PTS,over,14.5,220.0,,,0.5,-0.5,-1.0,L,12,2026-12-23T23:34:13Z,False
 2026-12-23,Ausar Thompson,PTS,over,14.5,250.0,,,0.5,-0.5,-1.0,L,7,2026-12-23T23:34:13Z,False
 2026-12-23,Obi Toppin,PTS,over,10.5,120.0,,,0.5,0.6,1.2,W,25,2026-12-24T01:55:25Z,False
+2026-12-25,Shai Gilgeous-Alexander,AST,under,4.5,130.0,,,1.5,-1.5,-1.0,L,7,2026-12-24T16:44:29Z,False
+2026-12-25,Giannis Antetokounmpo,AST,under,4.5,120.0,,,1.06,1.272,1.2,W,1,2026-12-24T16:44:29Z,False
+2026-12-25,Bam Adebayo,3PM,over,1.5,164.0,144,8.24,0.78,-0.78,-1.0,L,0,2026-12-25T05:33:30Z,False
+2026-12-25,Alex Caruso,AST,under,2.5,104.0,-108,5.86,0.58,-0.58,-1.0,L,5,2026-12-25T05:33:51Z,False
+2026-12-25,Austin Reaves,AST,over,7.5,180.0,,,0.5,-0.5,-1.0,L,6,2026-12-25T07:08:14Z,False
+2026-12-25,Jaylen Brown,R+A,under,8.5,108.0,109,-0.28,0.85,0.918,1.08,W,6,2026-12-25T10:38:47Z,False
+2026-12-25,Yaxel Lendeborg,AST,over,5.5,270.0,,,0.44,1.188,2.7,W,8,2026-12-25T13:46:23Z,False
+2026-12-25,Jaden McDaniels,REB,over,7.5,280.0,,,0.5,-0.5,-1.0,L,5,2026-12-25T15:21:04Z,False
+2026-12-25,Jamal Murray,R+A,over,10.5,-108.0,-115,2.98,0.92,-0.92,-1.0,L,10,2026-12-25T15:45:04Z,False
+2026-12-25,OG Anunoby,REB,over,5.5,162.0,,,0.5,0.81,1.62,W,6,2026-12-25T16:22:35Z,False
+2026-12-25,Quentin Grimes,AST,over,4.5,152.0,,,0.5,0.76,1.52,W,5,2026-12-25T17:17:21Z,False
+2026-12-25,Collin Sexton,AST,over,3.5,176.0,,,0.5,0.88,1.76,W,5,2026-12-25T20:58:11Z,False
+2026-12-25,Derrick Jones Jr.,PTS,over,14.5,240.0,,,0.44,-0.44,-1.0,L,10,2026-12-25T21:52:11Z,False
+2026-12-25,Rudy Gobert,AST,over,2.5,194.0,,,0.5,0.97,1.94,W,5,2026-12-25T23:39:00Z,False
+2026-12-25,Stephen Curry,PTS,over,29.5,162.0,,,0.43,-0.43,-1.0,L,23,2026-12-26T01:25:07Z,False
+2026-12-25,Draymond Green,AST,over,7.5,186.0,,,0.44,-0.44,-1.0,L,2,2026-12-26T03:09:34Z,False
+2026-12-25,Christian Braun,AST,over,3.5,285.0,,,0.39,-0.39,-1.0,L,0,2026-12-26T03:09:34Z,False
+2026-12-25,Kris Dunn,PTS,over,6.5,126.0,,,0.44,-0.44,-1.0,L,0,2026-12-26T03:09:34Z,False
