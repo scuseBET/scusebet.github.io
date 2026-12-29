@@ -282,3 +282,14 @@ date,player,market,side,line,price,close,clv,stake,units_k,units_flat,result,act
 2026-12-27,Tyrese Maxey,PRA,over,39.5,200.0,,,0.5,1.0,2.0,W,52,2026-12-27T23:38:24Z,False
 2026-12-27,Max Strus,REB,over,5.5,154.0,,,0.5,0.77,1.54,W,9,2026-12-28T01:36:48Z,False
 2026-12-27,Yanic Konan Niederhauser,REB,over,4.5,-106.0,,,1.5,-1.5,-1.0,L,2,2026-12-28T01:39:13Z,False
+2026-12-28,Jeremiah Fears,AST,over,5.5,128.0,140,-4.92,0.75,0.96,1.28,W,6,2026-12-28T05:30:42Z,False
+2026-12-28,Zion Williamson,AST,over,3.5,215.0,152,25.02,0.5,-0.5,-1.0,L,2,2026-12-28T05:49:09Z,False
+2026-12-28,James Harden,P+A,under,24.5,-118.0,,,1.01,-1.01,-1.0,L,28,2026-12-28T07:24:21Z,False
+2026-12-28,Brandon Williams,PTS,under,11.5,-104.0,-101,-1.53,0.63,-0.63,-1.0,L,34,2026-12-28T07:43:20Z,False
+2026-12-28,Brandon Williams,P+R,under,14.5,-118.0,,,0.25,-0.25,-1.0,L,39,2026-12-28T07:43:20Z,False
+2026-12-28,Nikola Jokic,PRA,under,43.5,-110.0,,,1.1,1.0,0.909,W,41,2026-12-28T07:43:20Z,False
+2026-12-28,Ayo Dosunmu,PRA,under,26.5,-104.0,,,1.5,-1.5,-1.0,L,29,2026-12-28T07:43:20Z,False
+2026-12-28,Christian Braun,PRA,under,16.5,-108.0,,,0.9,-0.9,-1.0,L,23,2026-12-28T08:21:33Z,False
+2026-12-28,Brandon Williams,AST,over,3.5,190.0,165,9.24,0.5,0.95,1.9,W,5,2026-12-28T13:38:49Z,False
+2026-12-28,Collin Murray-Boyles,AST,over,3.5,240.0,,,0.5,-0.5,-1.0,L,2,2026-12-28T16:44:43Z,False
+2026-12-28,Yves Missi,REB,under,5.5,-115.0,,,1.1,0.957,0.87,W,2,2026-12-28T23:41:51Z,False
